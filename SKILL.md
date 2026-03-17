@@ -115,7 +115,7 @@ Prior learnings: {learnings_summary}
 
 After the orchestrator completes:
 1. Read the final report from `research/reports/{id}.md`
-2. Write to Obsidian vault as a new note (if --output vault)
+2. If --output vault: run `node scripts/vault-write.mjs research/reports/{id}.md` to write structured note to Obsidian vault
 3. Post summary (first 500 words + link to full note) to Discord (if --output discord)
 4. Move state file to `research/completed/{slug}.json`
 
